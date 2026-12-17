@@ -20,10 +20,11 @@
     --fundo-principal: #fff;
     --texto: #000;
     --texto-inverso: #fff;
-    --destaque: #7b65d3;
-    --destaque-inverso: #bfafff;
-    --fundo-card: #e6e6e6;
-    --fundo-pagina: #fff;
+    --destaque: #7926ff;
+    --destaque-inverso: #aa76ffc5;
+    --link-footer: #ffffff;
+    --fundo-card: #ffffff;
+    --fundo-pagina: #d3d3d3;
 }
 
 .escuro {
@@ -31,7 +32,8 @@
     --texto: #ffffff;
     --texto-inverso: #000000;
     --destaque: #ff2600;
-    --destaque-inverso: #ff6d62e5;
+    --destaque-inverso: #ff4444ad;
+    --link-footer: #ff9900;
     --fundo-card: #474747;
     --fundo-pagina: #2c2c2c;
 }
@@ -304,9 +306,19 @@ footer {
 
     & a {
         text-decoration: none;
-        color: var(--destaque-inverso);
+        color: var(--link-footer);
     }
 }
+
+.video {
+    display: none;
+}
+
+#tema-btn {
+    cursor: pointer;
+}
+
+
 
 @media screen and (min-width: 700px) {
     .skill-container {
@@ -329,10 +341,27 @@ footer {
     }
 }
 
-.video {
-    display: none;
-}
+@media screen and (min-width: 1024px) {
+    main {
+        grid-template-columns: 10px 400px 1fr 10px;
+        gap: 20px;
+    }
 
-#tema-btn {
-    cursor: pointer;
+    .inicio {
+        display: none;
+    }
+
+    section.ficha {
+        background-color: var(--fundo-card);
+        position: sticky;
+        top: 115px;
+        padding: 80px 30px;
+        height: fit-content;
+        grid-column: 2 / 3;
+    }
+
+    section.detalhes {
+        margin-top: 45px;
+        grid-column: 3 / 4;
+    }
 }
