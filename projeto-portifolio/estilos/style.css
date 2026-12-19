@@ -31,8 +31,8 @@
     --fundo-principal: #3a3a3a;
     --texto: #ffffff;
     --texto-inverso: #000000;
-    --destaque: #ff2600;
-    --destaque-inverso: #ff4444ad;
+    --destaque: #ff9100;
+    --destaque-inverso: #ffbe44ad;
     --link-footer: #ff9900;
     --fundo-card: #474747;
     --fundo-pagina: #2c2c2c;
@@ -116,6 +116,7 @@ section.ficha img.foto {
 }
 
 section.ficha h1 {
+    text-align: center;
     color: var(--destaque);
     font-size: 1.5em;
     margin: 15px 0px;
@@ -132,10 +133,11 @@ div.social {
 
 div.social a {
     color: var(--destaque);
+    transition: all 0.3s;
 }
 
 div.social a:hover {
-    transition: color 0.3s;
+    transform: scale(1.1);
     color: var(--destaque-inverso);
 }
 
@@ -174,6 +176,7 @@ main svg {
 }
 
 .skill-container {
+    user-select: none;
     display: grid;
     grid-template-columns: 1fr;
     gap: 30px;
@@ -198,7 +201,7 @@ main svg {
     width: 100%;
     height: 10px;
     border-radius: 10px;
-    background-color: var(--fundo-principal);
+    background-color: var(--fundo-pagina);
     margin-bottom: 15px;
 }
 
@@ -219,6 +222,7 @@ main svg {
 }
 
 .formacao-container .curso {
+    user-select: none;
     background-color: var(--fundo-principal);
     padding: 10px;
     border-radius: 10px;
@@ -230,7 +234,7 @@ main svg {
     box-shadow: 0px 0px 1px 1px var(--destaque);
     border-left-width: 10px;
     border-color: var(--destaque);
-    cursor: pointer;
+    cursor: default;
 }
 
 .formacao-container .periodo {
@@ -249,6 +253,7 @@ main svg {
     display: flex;
     flex-direction: column-reverse;
     gap: 20px;
+    user-select: none;
 }
 
 .projeto-info {
@@ -270,7 +275,6 @@ main svg {
     box-shadow: 0px 0px 1px 1px var(--destaque);
     border-left-width: 10px;
     border-color: var(--destaque);
-    cursor: pointer;
 }
 
 .projeto a {
@@ -280,6 +284,7 @@ main svg {
     background-size: cover;
     width: 100%;
     height: 250px;
+    cursor: pointer;
 }
 
 summary {
@@ -289,7 +294,8 @@ summary {
     background-color: var(--destaque-inverso);
     width: 122px;
     border-radius: 20px;
-    
+    cursor: pointer;
+    user-select: none;
 }
 
 summary:hover {
